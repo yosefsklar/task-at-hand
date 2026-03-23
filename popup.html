@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task At Hand – Focus Timer</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img id="lock-icon" src="icons/unlocked-48.png" alt="Lock status" />
+      <h1>Focus Timer</h1>
+    </header>
+
+    <!-- Timer display (shown while running) -->
+    <section id="timer-display" class="hidden">
+      <div id="countdown" class="countdown">00:00:00</div>
+      <p id="progress-label" class="progress-label"></p>
+      <button id="btn-stop" class="btn btn-stop">Stop Timer</button>
+    </section>
+
+    <!-- Setup form (shown while idle) -->
+    <section id="timer-setup">
+      <div class="field-group">
+        <label for="hours">Hours</label>
+        <input type="number" id="hours" min="0" max="3" value="0" />
+      </div>
+      <div class="field-group">
+        <label for="minutes">Minutes</label>
+        <input type="number" id="minutes" min="0" max="59" value="25" />
+      </div>
+      <div class="field-group">
+        <label for="seconds">Seconds</label>
+        <input type="number" id="seconds" min="0" max="59" value="0" />
+      </div>
+      <p id="validation-msg" class="validation-msg hidden">
+        Please enter a duration between 1 second and 3 hours.
+      </p>
+      <button id="btn-start" class="btn btn-start">Start Timer</button>
+    </section>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

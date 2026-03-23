@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Task At Hand – Focus Timer",
+  "version": "1.0.0",
+  "description": "Set a focus timer (1 s – 3 h). While the timer runs, no new tabs can be opened.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "alarms"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/unlocked-16.png",
+      "48": "icons/unlocked-48.png",
+      "128": "icons/unlocked-128.png"
+    },
+    "default_title": "Task At Hand – Focus Timer"
+  },
+  "icons": {
+    "16": "icons/unlocked-16.png",
+    "48": "icons/unlocked-48.png",
+    "128": "icons/unlocked-128.png"
+  }
+}
